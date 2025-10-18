@@ -1,0 +1,112 @@
+.hero{
+    height: 100vh;
+    background-color: red;
+    background-image: url(../photo/image/hero-bg.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+  background-position: center;
+}
+
+
+.photo img{
+    width: 100%;
+}
+hr{
+    width: 60px;
+ 
+}
+h1{
+    color: white;
+}
+h3{
+    color: white;
+}
+.photo{
+    height: 100vh;
+    background-color: red;
+    background-image: url(../photo/image/counters-bg.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+ .demo img{
+    width: 100%;
+  
+} 
+.demo img:hover{
+    transition: all 0.9s;
+transform: scale(1.1);
+}
+.demo span{
+    color: #0078ff;
+}
+.photo2{
+    height: 100vh;
+    background-color: red;
+    background-image: url(../photo/image/overlay-bg.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+.end{
+    height: 100vh;
+    background-color: red;
+    background-image: url(../photo/image/overlay-bg.jpg);
+    background-size: cover;
+    background-attachment: fixed;
+}
+
+hr{
+    height: 3px;
+   
+}
+
+
+h3::after{
+    content:"|" ;
+    animation: typing 5s infinite;
+}
+@keyframes typing{
+    0%{
+  content:"|" ;
+    }
+       0%{
+          content:"D|" ;
+    }
+       10%{
+          content:"De|" ;
+    }
+      20%{
+          content:"Des|" ;
+    }
+    
+        30%{
+          content:"Desi|" ;
+    }
+       40%{
+          content:"Desig|" ;
+    }
+       50%{
+          content:"Design|" ;
+    }
+ 60%{
+          content:"Desig|" ;
+    }
+     70%{
+          content:"Desi|" ;
+    }
+    80%{
+          content:"Des|" ;
+    }
+     90%{
+          content:"De|" ;
+    }
+    100%{
+          content:"D|" ;
+    }
+      0%{
+  content:"|" ;
+    }
+} 
+
+.icon:hover i{
+    background-color: #0078ff;
+}
